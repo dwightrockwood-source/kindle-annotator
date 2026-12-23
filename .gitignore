@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# Build output
+build/
+dist/
+_build/
+*.app
+*.dmg
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and personal data
+.env
+*.key
+.kindle_annotator.json
+kindle-annotations*.md
+!examples/sample-annotations.md
+*.log
